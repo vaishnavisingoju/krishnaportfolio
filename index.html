@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Krishna Singoju Photography</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            Krishna Singoju
+            <span>Photography</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact" class="contact-link">Let's Talk ↗</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <p class="eyebrow">PHOTOGRAPHY · HYDERABAD</p>
+
+            <h1>
+                Life happens.<br>
+                <span>I capture it.</span>
+            </h1>
+
+            <p class="hero-description">
+                Honest moments, beautiful people,
+                and stories worth remembering.
+            </p>
+
+            <a href="#work" class="primary-button">
+                Explore my work ↓
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hero.jpg" alt="Photography portfolio cover">
+
+            <div class="image-caption">
+                <span>Behind every frame</span>
+                <span>01 / 06</span>
+            </div>
+        </div>
+
+        <!-- Cute anthropomorphic camera -->
+        <div class="camera-character">
+            <div class="camera-body">
+                <div class="camera-top"></div>
+
+                <div class="camera-eyes">
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="camera-smile"></div>
+            </div>
+
+            <p>Say cheese!</p>
+        </div>
+
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section" id="work">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">A LITTLE COLLECTION</p>
+                <h2>Frames I love.</h2>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="people">People</button>
+                <button class="filter" data-filter="events">Events</button>
+                <button class="filter" data-filter="stories">Stories</button>
+            </div>
+        </div>
+
+        <div class="gallery">
+
+            <div class="gallery-item" data-category="people">
+                <img src="images/photo1.jpg" alt="Portrait photograph">
+                <div class="gallery-info">
+                    <h3>People & Portraits</h3>
+                    <span>01</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="events">
+                <img src="images/photo2.jpg" alt="Event photograph">
+                <div class="gallery-info">
+                    <h3>Celebrations</h3>
+                    <span>02</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="stories">
+                <img src="images/photo3.jpg" alt="Documentary photograph">
+                <div class="gallery-info">
+                    <h3>Little Stories</h3>
+                    <span>03</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="people">
+                <img src="images/photo4.jpg" alt="Lifestyle photograph">
+                <div class="gallery-info">
+                    <h3>Everyday Life</h3>
+                    <span>04</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="events">
+                <img src="images/photo5.jpg" alt="Wedding photograph">
+                <div class="gallery-info">
+                    <h3>Special Days</h3>
+                    <span>05</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="stories">
+                <img src="images/photo6.jpeg" alt="Creative photography">
+                <div class="gallery-info">
+                    <h3>Visual Diaries</h3>
+                    <span>06</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+            <img src="images/hero.jpg" alt="Behind the camera">
+        </div>
+
+        <div class="about-content">
+            <p class="eyebrow">THE PERSON BEHIND THE CAMERA</p>
+
+            <h2>
+                Not just pictures.<br>
+                <span>Little pieces of life.</span>
+            </h2>
+
+            <p>
+                I'm Krishna, a photographer who loves capturing
+                the little things that make life beautiful.
+            </p>
+
+            <p>
+                From quiet portraits to loud celebrations,
+                I believe every photograph should feel like
+                a memory you can return to.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Let's create something ↗
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+
+        <p class="eyebrow">HAVE A STORY TO TELL?</p>
+
+        <h2>
+            Let's make<br>
+            <span>something memorable.</span>
+        </h2>
+
+        <a href="mailto:your@email.com" class="primary-button">
+            Get in touch ↗
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Krishna Singoju Photography</p>
+        <p>Made with love & a little light.</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close image">×</button>
+        <img src="" alt="Expanded photograph" id="lightbox-image">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
